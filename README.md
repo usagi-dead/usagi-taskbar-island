@@ -1,6 +1,6 @@
 # Usagi Taskbar Island
 
-![Liquid Glass Popup Player](./2.png)
+![Liquid Glass Popup Player](./screenshots/2.png)
 
 A modular **Liquid Glass** & **Fluent Design** island for the **Windows 11 taskbar**, combining a customizable **Media Bar**, **Full-View Popup Player**, real-time **WASAPI Audio Visualizer**, **WireGuard / AmneziaWG VPN Toggle**, and a standalone **Usagi Island Studio** window with live preview.
 
@@ -12,10 +12,10 @@ A modular **Liquid Glass** & **Fluent Design** island for the **Windows 11 taskb
 
 | Style | Preview |
 |---|---|
-| **Liquid Glass** (Unified Pill) | ![Liquid Glass Taskbar](./1.png) |
-| **Dynamic Contrast** (Unified Pill) | ![Dynamic Contrast](./3.png) |
-| **Separate Capsules** (Media & VPN Apart) | ![Separate Capsules](./5.png) |
-| **Minimal Solid Popup** | ![Minimal Solid Popup](./6.png) |
+| **Liquid Glass** (Unified Pill) | ![Liquid Glass Taskbar](./screenshots/1.png) |
+| **Dynamic Contrast** (Unified Pill) | ![Dynamic Contrast](./screenshots/3.png) |
+| **Separate Capsules** (Media & VPN Apart) | ![Separate Capsules](./screenshots/5.png) |
+| **Minimal Solid Popup** | ![Minimal Solid Popup](./screenshots/6.png) |
 
 ---
 
