@@ -15,7 +15,7 @@
 /*
 # Usagi Taskbar Island
 
-![Liquid Glass Popup Player](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/2.png)
+![Liquid Glass Popup Player](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/screenshots/2.png)
 
 A modular **Liquid Glass** & **Fluent Design** island for the **Windows 11 taskbar**, combining a customizable **Media Bar**, **Full-View Popup Player**, real-time **WASAPI Audio Visualizer**, **WireGuard / AmneziaWG VPN Toggle**, and a standalone **Usagi Island Studio** window with live preview.
 
@@ -25,10 +25,10 @@ A modular **Liquid Glass** & **Fluent Design** island for the **Windows 11 taskb
 
 | Style | Preview |
 |---|---|
-| **Liquid Glass** (Unified Pill) | ![Liquid Glass Taskbar](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/1.png) |
-| **Dynamic Contrast** (Unified Pill) | ![Dynamic Contrast](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/3.png) |
-| **Separate Capsules** (Media & VPN Apart) | ![Separate Capsules](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/5.png) |
-| **Minimal Solid Popup** | ![Minimal Solid Popup](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/6.png) |
+| **Liquid Glass** (Unified Pill) | ![Liquid Glass Taskbar](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/screenshots/1.png) |
+| **Dynamic Contrast** (Unified Pill) | ![Dynamic Contrast](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/screenshots/3.png) |
+| **Separate Capsules** (Media & VPN Apart) | ![Separate Capsules](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/screenshots/5.png) |
+| **Minimal Solid Popup** | ![Minimal Solid Popup](https://raw.githubusercontent.com/usagi-dead/usagi-taskbar-island/main/screenshots/6.png) |
 
 ---
 
